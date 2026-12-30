@@ -1,0 +1,517 @@
+{
+ "items": [
+  {
+   "id": "que-miras-bobo",
+   "archivo": "sonidos/que-miras-bobo.mp3",
+   "nombre": "Qué mirás, bobo",
+   "color": "#f5c84c",
+   "volumen": 80,
+   "ganancia": 0.785,
+   "oculto": false
+  },
+  {
+   "id": "atiendo-boludos",
+   "archivo": "sonidos/atiendo-boludos.mp3",
+   "nombre": "Atiendo boludos",
+   "color": "#f5c84c",
+   "volumen": 80,
+   "ganancia": 0.832,
+   "oculto": false
+  },
+  {
+   "id": "ahi-lo-tenes-al-pelotudo",
+   "archivo": "sonidos/ahi-lo-tenes-al-pelotudo.mp3",
+   "nombre": "Ahí lo tenés al pelotudo",
+   "color": "#f5c84c",
+   "volumen": 80,
+   "ganancia": 1.0,
+   "oculto": false
+  },
+  {
+   "id": "van-a-sortear-el-chancho",
+   "archivo": "sonidos/van-a-sortear-el-chancho.mp3",
+   "nombre": "Van a sortear el chancho",
+   "color": "#f5c84c",
+   "volumen": 80,
+   "ganancia": 0.759,
+   "oculto": false
+  },
+  {
+   "id": "ponele-voluntad",
+   "archivo": "sonidos/ponele-voluntad.mp3",
+   "nombre": "Ponele voluntad",
+   "color": "#f5c84c",
+   "volumen": 80,
+   "ganancia": 0.442,
+   "oculto": false
+  },
+  {
+   "id": "estoy-cansado-jefe",
+   "archivo": "sonidos/estoy-cansado-jefe.mp3",
+   "nombre": "Estoy cansado, jefe",
+   "color": "#f5c84c",
+   "volumen": 80,
+   "ganancia": 0.525,
+   "oculto": false
+  },
+  {
+   "id": "esto-no-es-coca-papi",
+   "archivo": "sonidos/esto-no-es-coca-papi.mp3",
+   "nombre": "Esto no es coca, papi",
+   "color": "#f5c84c",
+   "volumen": 80,
+   "ganancia": 0.861,
+   "oculto": false
+  },
+  {
+   "id": "que-dificil-me-la-pusiste",
+   "archivo": "sonidos/que-dificil-me-la-pusiste.mp3",
+   "nombre": "Qué difícil me la pusiste, diablo",
+   "color": "#f5c84c",
+   "volumen": 80,
+   "ganancia": 0.871,
+   "oculto": false
+  },
+  {
+   "id": "que-exagerado",
+   "archivo": "sonidos/que-exagerado.mp3",
+   "nombre": "Qué exagerado",
+   "color": "#f5c84c",
+   "volumen": 80,
+   "ganancia": 0.851,
+   "oculto": false
+  },
+  {
+   "id": "no-se-que-dijo-pero-miente",
+   "archivo": "sonidos/no-se-que-dijo-pero-miente.mp3",
+   "nombre": "No sé qué dijo, pero miente",
+   "color": "#f5c84c",
+   "volumen": 80,
+   "ganancia": 1.084,
+   "oculto": false
+  },
+  {
+   "id": "pefeto-caballedo",
+   "archivo": "sonidos/pefeto-caballedo.mp3",
+   "nombre": "Pefeto, caballedo",
+   "color": "#f5c84c",
+   "volumen": 80,
+   "ganancia": 0.708,
+   "oculto": false
+  },
+  {
+   "id": "romanceeee",
+   "archivo": "sonidos/romanceeee.mp3",
+   "nombre": "Romanceeee",
+   "color": "#f5c84c",
+   "volumen": 80,
+   "ganancia": 0.891,
+   "oculto": false
+  },
+  {
+   "id": "oh-my-god",
+   "archivo": "sonidos/oh-my-god.mp3",
+   "nombre": "Oh my God",
+   "color": "#f5c84c",
+   "volumen": 80,
+   "ganancia": 0.442,
+   "oculto": false
+  },
+  {
+   "id": "faaah",
+   "archivo": "sonidos/faaah.mp3",
+   "nombre": "Faaah",
+   "color": "#f5c84c",
+   "volumen": 80,
+   "ganancia": 0.851,
+   "oculto": false
+  },
+  {
+   "id": "ahh",
+   "archivo": "sonidos/ahh.mp3",
+   "nombre": "Ahh",
+   "color": "#f5c84c",
+   "volumen": 80,
+   "ganancia": 0.653,
+   "oculto": false
+  },
+  {
+   "id": "hee-hee",
+   "archivo": "sonidos/hee-hee.mp3",
+   "nombre": "Hee-hee",
+   "color": "#f5c84c",
+   "volumen": 80,
+   "ganancia": 1.799,
+   "oculto": false
+  },
+  {
+   "id": "eder",
+   "archivo": "sonidos/eder.mp3",
+   "nombre": "Eder",
+   "color": "#f5c84c",
+   "volumen": 80,
+   "ganancia": 1.259,
+   "oculto": false
+  },
+  {
+   "id": "buzzer-de-error",
+   "archivo": "sonidos/buzzer-de-error.mp3",
+   "nombre": "Buzzer de error",
+   "color": "#62aef2",
+   "volumen": 80,
+   "ganancia": 0.569,
+   "oculto": false
+  },
+  {
+   "id": "bonk",
+   "archivo": "sonidos/bonk.mp3",
+   "nombre": "Bonk",
+   "color": "#62aef2",
+   "volumen": 80,
+   "ganancia": 1.0,
+   "oculto": false
+  },
+  {
+   "id": "crac-de-huesos",
+   "archivo": "sonidos/crac-de-huesos.mp3",
+   "nombre": "Crac de huesos",
+   "color": "#62aef2",
+   "volumen": 80,
+   "ganancia": 1.0,
+   "oculto": false
+  },
+  {
+   "id": "pina",
+   "archivo": "sonidos/pina.mp3",
+   "nombre": "Piña",
+   "color": "#62aef2",
+   "volumen": 80,
+   "ganancia": 0.468,
+   "oculto": false
+  },
+  {
+   "id": "cano-metalico",
+   "archivo": "sonidos/cano-metalico.mp3",
+   "nombre": "Caño metálico",
+   "color": "#62aef2",
+   "volumen": 80,
+   "ganancia": 0.269,
+   "oculto": false
+  },
+  {
+   "id": "pip-de-censura",
+   "archivo": "sonidos/pip-de-censura.mp3",
+   "nombre": "Pip de censura",
+   "color": "#62aef2",
+   "volumen": 80,
+   "ganancia": 1.059,
+   "oculto": false
+  },
+  {
+   "id": "pedo-seco",
+   "archivo": "sonidos/pedo-seco.mp3",
+   "nombre": "Pedo seco",
+   "color": "#62aef2",
+   "volumen": 80,
+   "ganancia": 0.891,
+   "oculto": false
+  },
+  {
+   "id": "piuw",
+   "archivo": "sonidos/piuw.mp3",
+   "nombre": "Piuw",
+   "color": "#62aef2",
+   "volumen": 80,
+   "ganancia": 0.923,
+   "oculto": false
+  },
+  {
+   "id": "el-batido",
+   "archivo": "sonidos/el-batido.mp3",
+   "nombre": "El batido",
+   "color": "#62aef2",
+   "volumen": 80,
+   "ganancia": 1.072,
+   "oculto": false
+  },
+  {
+   "id": "sirena-de-peligro",
+   "archivo": "sonidos/sirena-de-peligro.mp3",
+   "nombre": "Sirena de peligro",
+   "color": "#62aef2",
+   "volumen": 80,
+   "ganancia": 0.422,
+   "oculto": false
+  },
+  {
+   "id": "impacto",
+   "archivo": "sonidos/impacto.mp3",
+   "nombre": "Impacto",
+   "color": "#62aef2",
+   "volumen": 80,
+   "ganancia": 0.537,
+   "oculto": false
+  },
+  {
+   "id": "windows-xp",
+   "archivo": "sonidos/windows-xp.mp3",
+   "nombre": "Inicio de Windows XP",
+   "color": "#62aef2",
+   "volumen": 80,
+   "ganancia": 1.109,
+   "oculto": false
+  },
+  {
+   "id": "mercado-pago",
+   "archivo": "sonidos/mercado-pago.mp3",
+   "nombre": "Transferencia Mercado Pago",
+   "color": "#62aef2",
+   "volumen": 80,
+   "ganancia": 2.483,
+   "oculto": false
+  },
+  {
+   "id": "grillos",
+   "archivo": "sonidos/grillos.mp3",
+   "nombre": "Grillos",
+   "color": "#62aef2",
+   "volumen": 80,
+   "ganancia": 1.585,
+   "oculto": false
+  },
+  {
+   "id": "miau-triste",
+   "archivo": "sonidos/miau-triste.mp3",
+   "nombre": "Miau triste",
+   "color": "#62aef2",
+   "volumen": 80,
+   "ganancia": 0.543,
+   "oculto": false
+  },
+  {
+   "id": "audio-2",
+   "archivo": "sonidos/audio-2.mp3",
+   "nombre": "Audio 2",
+   "color": "#62aef2",
+   "volumen": 80,
+   "ganancia": 1.0,
+   "oculto": false
+  },
+  {
+   "id": "redoble-de-suspenso",
+   "archivo": "sonidos/redoble-de-suspenso.mp3",
+   "nombre": "Redoble de suspenso",
+   "color": "#cfa6f7",
+   "volumen": 80,
+   "ganancia": 0.759,
+   "oculto": false
+  },
+  {
+   "id": "suspenso-multimedios",
+   "archivo": "sonidos/suspenso-multimedios.mp3",
+   "nombre": "Suspenso Multimedios",
+   "color": "#cfa6f7",
+   "volumen": 80,
+   "ganancia": 0.668,
+   "oculto": false
+  },
+  {
+   "id": "trombon-triste",
+   "archivo": "sonidos/trombon-triste.mp3",
+   "nombre": "Trombón triste",
+   "color": "#cfa6f7",
+   "volumen": 80,
+   "ganancia": 0.733,
+   "oculto": false
+  },
+  {
+   "id": "violin-triste",
+   "archivo": "sonidos/violin-triste.mp3",
+   "nombre": "Violín triste",
+   "color": "#cfa6f7",
+   "volumen": 80,
+   "ganancia": 0.556,
+   "oculto": false
+  },
+  {
+   "id": "trompeta-funebre",
+   "archivo": "sonidos/trompeta-funebre.mp3",
+   "nombre": "Trompeta fúnebre",
+   "color": "#cfa6f7",
+   "volumen": 80,
+   "ganancia": 2.018,
+   "oculto": false
+  },
+  {
+   "id": "remate-de-chiste",
+   "archivo": "sonidos/remate-de-chiste.mp3",
+   "nombre": "Remate de chiste malo",
+   "color": "#cfa6f7",
+   "volumen": 80,
+   "ganancia": 1.0,
+   "oculto": false
+  },
+  {
+   "id": "aleluya",
+   "archivo": "sonidos/aleluya.mp3",
+   "nombre": "Aleluya",
+   "color": "#cfa6f7",
+   "volumen": 80,
+   "ganancia": 0.804,
+   "oculto": false
+  },
+  {
+   "id": "fanfarria-de-carrera",
+   "archivo": "sonidos/fanfarria-de-carrera.mp3",
+   "nombre": "Fanfarria de carrera",
+   "color": "#cfa6f7",
+   "volumen": 80,
+   "ganancia": 1.603,
+   "oculto": false
+  },
+  {
+   "id": "creditos-finales",
+   "archivo": "sonidos/creditos-finales.mp3",
+   "nombre": "Créditos finales",
+   "color": "#cfa6f7",
+   "volumen": 80,
+   "ganancia": 1.0,
+   "oculto": false
+  },
+  {
+   "id": "cronica-tv",
+   "archivo": "sonidos/cronica-tv.mp3",
+   "nombre": "Crónica TV",
+   "color": "#7ddb98",
+   "volumen": 80,
+   "ganancia": 1.303,
+   "oculto": false
+  },
+  {
+   "id": "el-padrino",
+   "archivo": "sonidos/el-padrino.mp3",
+   "nombre": "El Padrino",
+   "color": "#7ddb98",
+   "volumen": 80,
+   "ganancia": 1.445,
+   "oculto": false
+  },
+  {
+   "id": "mision-imposible",
+   "archivo": "sonidos/mision-imposible.mp3",
+   "nombre": "Misión Imposible",
+   "color": "#7ddb98",
+   "volumen": 80,
+   "ganancia": 0.562,
+   "oculto": false
+  },
+  {
+   "id": "harry-potter",
+   "archivo": "sonidos/harry-potter.mp3",
+   "nombre": "Harry Potter",
+   "color": "#7ddb98",
+   "volumen": 80,
+   "ganancia": 0.543,
+   "oculto": false
+  },
+  {
+   "id": "gta-san-andreas",
+   "archivo": "sonidos/gta-san-andreas.mp3",
+   "nombre": "GTA San Andreas",
+   "color": "#7ddb98",
+   "volumen": 80,
+   "ganancia": 1.202,
+   "oculto": false
+  },
+  {
+   "id": "20th-century-fox",
+   "archivo": "sonidos/20th-century-fox.mp3",
+   "nombre": "20th Century Fox",
+   "color": "#7ddb98",
+   "volumen": 80,
+   "ganancia": 1.059,
+   "oculto": false
+  },
+  {
+   "id": "universal",
+   "archivo": "sonidos/universal.mp3",
+   "nombre": "Universal",
+   "color": "#7ddb98",
+   "volumen": 80,
+   "ganancia": 0.794,
+   "oculto": false
+  },
+  {
+   "id": "eye-of-the-tiger",
+   "archivo": "sonidos/eye-of-the-tiger.mp3",
+   "nombre": "Eye of the Tiger",
+   "color": "#7ddb98",
+   "volumen": 80,
+   "ganancia": 0.452,
+   "oculto": false
+  },
+  {
+   "id": "spiderman",
+   "archivo": "sonidos/spiderman.mp3",
+   "nombre": "Spiderman",
+   "color": "#7ddb98",
+   "volumen": 80,
+   "ganancia": 0.676,
+   "oculto": false
+  },
+  {
+   "id": "dexter",
+   "archivo": "sonidos/dexter.mp3",
+   "nombre": "Dexter",
+   "color": "#7ddb98",
+   "volumen": 80,
+   "ganancia": 1.445,
+   "oculto": false
+  },
+  {
+   "id": "el-senor-de-la-noche",
+   "archivo": "sonidos/el-senor-de-la-noche.mp3",
+   "nombre": "El señor de la noche",
+   "color": "#7ddb98",
+   "volumen": 80,
+   "ganancia": 0.285,
+   "oculto": false
+  },
+  {
+   "id": "musica-de-ascensor",
+   "archivo": "sonidos/musica-de-ascensor.mp3",
+   "nombre": "Música de ascensor",
+   "color": "#7ddb98",
+   "volumen": 80,
+   "ganancia": 0.589,
+   "oculto": false
+  },
+  {
+   "id": "cancion-india",
+   "archivo": "sonidos/cancion-india.mp3",
+   "nombre": "Canción india",
+   "color": "#7ddb98",
+   "volumen": 80,
+   "ganancia": 0.661,
+   "oculto": false
+  },
+  {
+   "id": "aura",
+   "archivo": "sonidos/aura.mp3",
+   "nombre": "Aura",
+   "color": "#7ddb98",
+   "volumen": 80,
+   "ganancia": 0.363,
+   "oculto": false
+  },
+  {
+   "id": "among-us",
+   "archivo": "sonidos/among-us.mp3",
+   "nombre": "Among Us",
+   "color": "#7ddb98",
+   "volumen": 80,
+   "ganancia": 1.0,
+   "oculto": false
+  }
+ ]
+}
