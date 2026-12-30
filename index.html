@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#15171c">
+<title>Botonera</title>
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header class="barra solo-uso">
+  <h1>Botonera</h1>
+  <div class="visor" aria-live="off">
+    <span id="estado">En silencio</span>
+    <strong id="sonando"></strong>
+    <span id="resta"></span>
+  </div>
+  <div class="conexion" id="conexion" data-estado="cargando" role="status">
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 13l5 5L20 6"/></svg>
+    <span id="textoConexion">Cargando sonidos…</span>
+  </div>
+  <button type="button" class="linea cuadrado" id="pantalla" aria-label="Pantalla completa" title="Pantalla completa">
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>
+  </button>
+  <button type="button" class="linea" id="editar">Editar</button>
+  <button type="button" class="parar" id="parar"><span>Parar todo</span><kbd>Espacio</kbd></button>
+</header>
+
+<header class="barra solo-edicion">
+  <h1>Modo edición</h1>
+  <p>Tocá un botón para cambiarlo o arrastralo para moverlo de lugar.</p>
+  <button type="button" class="lleno" id="listo">Listo</button>
+</header>
+
+<div class="cuerpo">
+  <main id="grilla" aria-label="Sonidos"></main>
+  <aside class="solo-edicion" id="panel">
+    <h2>Botón elegido</h2>
+    <div class="campo">
+      <label for="nombre">Nombre</label>
+      <input id="nombre" type="text" maxlength="60" autocomplete="off" spellcheck="false">
+    </div>
+    <div class="campo">
+      <span id="rotuloColor">Color</span>
+      <div class="colores" id="colores" role="group" aria-labelledby="rotuloColor"></div>
+    </div>
+    <div class="campo">
+      <div class="fila"><label for="volumen">Volumen</label><output id="textoVolumen" for="volumen"></output></div>
+      <input id="volumen" type="range" min="0" max="100" step="1">
+    </div>
+    <div class="par">
+      <button type="button" class="lleno" id="probar">Probar</button>
+      <button type="button" class="linea" id="ocultar">Ocultar</button>
+      <button type="button" class="linea" id="moverAntes">← Mover</button>
+      <button type="button" class="linea" id="moverDespues">Mover →</button>
+    </div>
+    <div class="pie">
+      <h2>Llevar a otra compu</h2>
+      <p id="avisoCopia"></p>
+      <div class="par">
+        <button type="button" class="linea" id="exportar">Exportar</button>
+        <button type="button" class="linea" id="importar">Importar</button>
+      </div>
+      <button type="button" class="linea" id="verOcultos">Audios ocultos</button>
+      <button type="button" class="linea" id="restablecer">Volver a la original</button>
+    </div>
+  </aside>
+</div>
+
+<dialog id="ventanaOcultos">
+  <h2>Audios ocultos</h2>
+  <div id="listaOcultos"></div>
+  <button type="button" class="lleno" id="cerrarOcultos">Cerrar</button>
+</dialog>
+
+<dialog id="ventanaPregunta">
+  <h2 id="tituloPregunta"></h2>
+  <p id="textoPregunta"></p>
+  <div class="par">
+    <button type="button" class="linea" id="no">Cancelar</button>
+    <button type="button" class="lleno" id="si"></button>
+  </div>
+</dialog>
+
+<div id="soltar" hidden>Soltá los audios para agregarlos</div>
+<div id="aviso" role="status" hidden><span></span><button type="button" hidden></button></div>
+<input type="file" id="archivoAudio" accept="audio/*,.mp3,.wav,.ogg,.m4a" multiple hidden>
+<input type="file" id="archivoConfig" accept=".json,application/json" hidden>
+<noscript>Para usar la botonera hay que activar JavaScript.</noscript>
+<script src="app.js"></script>
+</body>
+</html>
