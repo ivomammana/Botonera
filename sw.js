@@ -1,5 +1,5 @@
 // Generado por herramientas/armar.py: no editar a mano
-const VERSION = 'botonera-abfc19f002ac';
+const VERSION = 'botonera-b73ddd4d5fa8';
 const ARCHIVOS = [
  "./",
  "app.js",
@@ -52,6 +52,19 @@ const ARCHIVOS = [
  "sonidos/pip-de-censura.mp3",
  "sonidos/piuw.mp3",
  "sonidos/ponele-voluntad.mp3",
+ "sonidos/propio-0af51674-abd3-410d-a216-493afde5ac7a.mp3",
+ "sonidos/propio-0b249e25-b8bc-4b58-b461-fffed6dc2823.mp3",
+ "sonidos/propio-1bf6a8ac-b6fd-4212-9a38-0d3fe00efb9f.mp3",
+ "sonidos/propio-23d678e0-6df1-404f-aeec-88006bbceb0c.mp3",
+ "sonidos/propio-3dec92c7-1754-44ba-8b8c-e4dff1e111d3.mp3",
+ "sonidos/propio-4c3ee6c7-a411-42f3-99be-8f753101b287.mp3",
+ "sonidos/propio-8572e728-7298-4bbc-a250-e3aa2caccdbb.mp3",
+ "sonidos/propio-ac1f314a-6ecc-4304-bcf4-f935d9d5ea97.mp3",
+ "sonidos/propio-b8b7afa7-6a1a-49cf-a372-f39989751d44.mp3",
+ "sonidos/propio-c4c53d1b-f874-47e3-8bb4-be1a010ef652.mp3",
+ "sonidos/propio-d9342103-7dce-4948-9c16-c8b57a63be71.mp3",
+ "sonidos/propio-eebadb8a-3ae3-429b-b9c8-9a8adc75bb9f.mp3",
+ "sonidos/propio-f5fdb19a-4062-44c1-83df-0cb73f8b791e.mp3",
  "sonidos/que-dificil-me-la-pusiste.mp3",
  "sonidos/que-exagerado.mp3",
  "sonidos/que-miras-bobo.mp3",
